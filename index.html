@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harris Basra · The Lifeline</title>
+<meta name="description" content="Harris Basra: software engineer, IoT tinkerer, novelist, runner, gamer. His life, drawn as a transit map.">
+<meta property="og:title" content="Harris Basra · The Lifeline">
+<meta property="og:description" content="A life drawn as a transit map. Pick a line and ride it.">
+<meta property="og:image" content="https://harrisbasra.com/assets/me.jpg">
+<meta name="theme-color" content="#F3F0E8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23F0471E' stroke-width='10'/%3E%3Crect x='0' y='24' width='64' height='16' fill='%231747C9'/%3E%3Ctext x='32' y='37' font-family='Arial' font-weight='900' font-size='13' fill='white' text-anchor='middle'%3EHB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#app">Skip to content</a>
+
+<header class="topbar">
+  <a href="#/" class="brand" aria-label="Home">
+    <span class="roundel" aria-hidden="true"><span>HB</span></span>
+    <span class="brand-text">Harris Basra <em>Lifeline</em></span>
+  </a>
+  <nav class="topnav" aria-label="Main">
+    <a href="#/" data-nav="home">Map</a>
+    <a href="#/lines" data-nav="lines">Lines</a>
+    <a href="#/timetable" data-nav="timetable">Timetable</a>
+    <a href="#/rooms" data-nav="rooms">Rooms</a>
+    <a href="#/pass" data-nav="pass">Pass</a>
+  </nav>
+  <div class="top-actions">
+    <button class="btn-ghost" id="searchBtn" aria-label="Search stations"><span>Where to?</span><kbd>/</kbd></button>
+    <button class="btn-ghost icon" id="themeBtn" aria-label="Toggle night service" title="Night service"><span class="moon"></span></button>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<!-- station ticket drawer -->
+<aside class="ticket-wrap" id="ticket" aria-hidden="true">
+  <div class="ticket-scrim" data-close></div>
+  <article class="ticket" role="dialog" aria-modal="true" aria-labelledby="ticketTitle"></article>
+</aside>
+
+<!-- search palette -->
+<div class="palette" id="palette" aria-hidden="true">
+  <div class="palette-scrim" data-close></div>
+  <div class="palette-box" role="dialog" aria-modal="true" aria-label="Search">
+    <label class="palette-input">
+      <span>Where to?</span>
+      <input id="paletteInput" type="text" placeholder="Try ‘GTA’, ‘Flutter’, ‘novel’, ‘running’…" autocomplete="off" spellcheck="false">
+    </label>
+    <ul id="paletteList" role="listbox"></ul>
+    <footer><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> board</span><span><kbd>esc</kbd> leave</span></footer>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="mind-gap" aria-hidden="true">MIND THE GAP</div>
+  <div class="foot-row">
+    <p>© <span id="year"></span> Harris Basra · Lahore. Hand-built, no templates. Last service update <span id="updated"></span>.</p>
+    <p class="foot-links" id="footLinks"></p>
+  </div>
+  <button class="bunny" id="bunny" aria-label="Poke the rabbit" title="Poke the rabbit">
+    <svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><ellipse cx="30" cy="32" rx="18" ry="13"/><circle cx="46" cy="24" r="9"/><ellipse cx="44" cy="8" rx="3.2" ry="10" transform="rotate(-12 44 8)"/><ellipse cx="51" cy="9" rx="3.2" ry="10" transform="rotate(14 51 9)"/><circle cx="12" cy="30" r="5"/><rect x="22" y="40" width="10" height="5" rx="2.5"/><rect x="38" y="40" width="10" height="5" rx="2.5"/></g><circle cx="49" cy="23" r="1.6" fill="var(--paper)"/></svg>
+  </button>
+</footer>
+
+<script src="data/life.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
