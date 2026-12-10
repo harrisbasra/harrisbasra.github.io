@@ -219,13 +219,13 @@ window.LIFE = {
     { id: "tu95", lines: ["arcade"], date: "2026-10-19", featured: true,
       title: "Ту-95 Bear", place: "Browser · one HTML file",
       body: "Fly the Tu-95, B-52, C-130, C-17, B-1B and Tu-160 through eight sorties: valley gates, bombing ranges, mid-air refuelling and a night-storm bail-out. It has a real flight model, no dependencies and no build step. There's also a 3D mode over Lahore.",
-      tags: ["Game", "Flight sim", "Vanilla JS"], play: "https://harrisbasra.github.io/tu95-bear/",
-      links: [{ label: "▶ Play", href: "https://harrisbasra.github.io/tu95-bear/" }, { label: "Fly 3D: Lahore", href: "https://harrisbasra.github.io/tu95-bear/3d/" }, { label: "Repo", href: "https://github.com/harrisbasra/tu95-bear" }] },
+      tags: ["Game", "Flight sim", "Vanilla JS"], play: "https://harrisbasra.com/tu95-bear/",
+      links: [{ label: "▶ Play", href: "https://harrisbasra.com/tu95-bear/" }, { label: "Fly 3D: Lahore", href: "https://harrisbasra.com/tu95-bear/3d/" }, { label: "Repo", href: "https://github.com/harrisbasra/tu95-bear" }] },
     { id: "gta-lums", lines: ["arcade", "study"], date: "2026-12-07", featured: true,
       title: "GTA LUMS", place: "Browser · three.js + Rapier",
       body: "The whole LUMS campus as a GTA-style open world, built from OpenStreetMap with about 1,500 trees traced from satellite images. It has Pacejka tyre physics, a helicopter on the cricket ground, wanted stars, campus security and a chai stall. This is the interchange where the Arcade Line meets the Scholar Line.",
-      tags: ["Game", "three.js", "Open world"], play: "https://harrisbasra.github.io/gta-lums/",
-      links: [{ label: "▶ Play", href: "https://harrisbasra.github.io/gta-lums/" }, { label: "Repo", href: "https://github.com/harrisbasra/gta-lums" }] },
+      tags: ["Game", "three.js", "Open world"], play: "https://harrisbasra.com/gta-lums/",
+      links: [{ label: "▶ Play", href: "https://harrisbasra.com/gta-lums/" }, { label: "Repo", href: "https://github.com/harrisbasra/gta-lums" }] },
 
     /* ---------- Ink ---------- */
     { id: "rising-sun", lines: ["ink"], date: "2026-03-01",
